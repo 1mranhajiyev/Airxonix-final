@@ -1,0 +1,6 @@
+{
+  "name": "Qix Clone",
+  "description": "Unity 3D Game Consultation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
